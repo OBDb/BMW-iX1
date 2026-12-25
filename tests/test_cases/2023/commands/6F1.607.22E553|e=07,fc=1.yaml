@@ -1,0 +1,32 @@
+command_id: 6F1.607.22E553|e=07,fc=1
+test_cases:
+- expected_values:
+    IX1_HVBAT_CELL_V_MAX: 3.888
+    IX1_HVBAT_CELL_V_MIN: 3.882
+  response: |-
+    607F1100762E5530F2A
+    607F1210F30
+- expected_values:
+    IX1_HVBAT_CELL_V_MAX: 3.911
+    IX1_HVBAT_CELL_V_MIN: 3.904
+  response: |-
+    607F1100762E5530F40
+    607F1210F47
+- expected_values:
+    IX1_HVBAT_CELL_V_MAX: 3.919
+    IX1_HVBAT_CELL_V_MIN: 3.915
+  response: |-
+    607F1100762E5530F4B
+    607F1210F4F
+- expected_values:
+    IX1_HVBAT_CELL_V_MAX: 3.936
+    IX1_HVBAT_CELL_V_MIN: 3.931
+  response: |-
+    607F1100762E5530F5B
+    607F1210F60
+- expected_values:
+    IX1_HVBAT_CELL_V_MAX: 4.052
+    IX1_HVBAT_CELL_V_MIN: 4.045
+  response: |-
+    607F1100762E5530FCD
+    607F1210FD4

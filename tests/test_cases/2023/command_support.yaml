@@ -1,4 +1,4 @@
-model_year: 2026
+model_year: 2023
 supported_commands_by_ecu:
   "6F1":
   - 6F1.607.22DDC0|e=07,fc=1:IX1_HVBAT_CT_AVG,IX1_HVBAT_CT_MAX,IX1_HVBAT_CT_MIN
@@ -17,6 +17,8 @@ supported_commands_by_ecu:
   - 6F1.629.22DC9B|e=29,fc=1:IX1_TPMS_BAT_RR,IX1_TPMS_POS_RR,IX1_TPMS_RX_RR,IX1_TP_RR,IX1_TP_SET_RR,IX1_TT_RR
   - 6F1.630.22DB57|e=30,fc=1:IX1_B_MODE
   - 6F1.63A.22E5B0|e=3A,fc=1:IX1_GEAR_SHIFT
+unsupported_commands_by_ecu:
+  "6F1":
+  - 6F1.612.22586A|e=12,fc=1:IX1_BATTERY_V
   - 6F1.663.22D107|e=63,fc=1:IX1_VSS
   - 6F1.663.22D112|e=63,fc=1:IX1_AAT
-unsupported_commands_by_ecu: {}
