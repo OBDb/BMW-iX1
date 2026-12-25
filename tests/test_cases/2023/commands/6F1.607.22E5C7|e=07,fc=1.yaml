@@ -1,0 +1,44 @@
+command_id: 6F1.607.22E5C7|e=07,fc=1
+test_cases:
+- expected_values:
+    IX1_HVBAT_E_CAP: 61.28
+    IX1_HVBAT_E_STORED: 41.7
+  response: |-
+    607F1100762E5C723D2
+    607F1212B78
+- expected_values:
+    IX1_HVBAT_E_CAP: 61.31
+    IX1_HVBAT_E_STORED: 42.13
+  response: |-
+    607F1100762E5C723FD
+    607F1212B7B
+- expected_values:
+    IX1_HVBAT_E_CAP: 61.31
+    IX1_HVBAT_E_STORED: 42.17
+  response: |-
+    607F1100762E5C72401
+    607F1212B7B
+- expected_values:
+    IX1_HVBAT_E_CAP: 61.35
+    IX1_HVBAT_E_STORED: 42.44
+  response: |-
+    607F1100762E5C7241C
+    607F1212B7F
+- expected_values:
+    IX1_HVBAT_E_CAP: 61.37
+    IX1_HVBAT_E_STORED: 42.61
+  response: |-
+    607F1100762E5C7242D
+    607F1212B81
+- expected_values:
+    IX1_HVBAT_E_CAP: 61.48
+    IX1_HVBAT_E_STORED: 42.92
+  response: |-
+    607F1100762E5C7244C
+    607F1212B8C
+- expected_values:
+    IX1_HVBAT_E_CAP: 61.42
+    IX1_HVBAT_E_STORED: 47.34
+  response: |-
+    607F1100762E5C72606
+    607F1212B86

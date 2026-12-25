@@ -1,0 +1,32 @@
+command_id: 6F1.607.22E561|e=07,fc=1
+test_cases:
+- expected_values:
+    IX1_HVBAT_CURRENT: -1.12
+  response: |-
+    607F1100762E5610000
+    607F1210070
+- expected_values:
+    IX1_HVBAT_CURRENT: -4.79
+  response: |-
+    607F1100762E5610000
+    607F12101DF
+- expected_values:
+    IX1_HVBAT_CURRENT: 157.13
+  response: |-
+    607F1100762E561FFFF
+    607F121C29F
+- expected_values:
+    IX1_HVBAT_CURRENT: 81.45
+  response: |-
+    607F1100762E561FFFF
+    607F121E02F
+- expected_values:
+    IX1_HVBAT_CURRENT: 39.86
+  response: |-
+    607F1100762E561FFFF
+    607F121F06E
+- expected_values:
+    IX1_HVBAT_CURRENT: 0.1
+  response: |-
+    607F1100762E561FFFF
+    607F121FFF6

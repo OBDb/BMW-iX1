@@ -1,0 +1,14 @@
+command_id: 6F1.607.22E54D|e=07,fc=1
+test_cases:
+- expected_values:
+    IX1_BAT_V: 303.32
+  response: 607F10562E54D767C
+- expected_values:
+    IX1_BAT_V: 307.16
+  response: 607F10562E54D77FC
+- expected_values:
+    IX1_BAT_V: 307.2
+  response: 607F10562E54D7800
+- expected_values:
+    IX1_BAT_V: 314.9
+  response: 607F10562E54D7B02
